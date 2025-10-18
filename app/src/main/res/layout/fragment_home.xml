@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/home3"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:paddingBottom="@dimen/content_bottom_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:paddingBottom="8dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_smile"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/header"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="My Day"
+                android:textColor="@color/on_surface"
+                android:textSize="26sp"
+                android:fontFamily="sans-serif-medium"
+                android:shadowColor="#33FFFFFF"
+                android:shadowDx="0"
+                android:shadowDy="1"
+                android:shadowRadius="2"/>
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_avatar_circle"
+                android:contentDescription="@null" />
+        </LinearLayout>
+
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="10dp"
+            app:strokeWidth="0dp"
+            app:cardBackgroundColor="@android:color/transparent"
+            app:rippleColor="@color/ripple_soft">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_glass"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Believe in yourself"
+                    android:textColor="@color/on_surface"
+                    android:textSize="20sp"
+                    android:fontFamily="sans-serif-medium"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="and you will be unstoppable."
+                    android:textColor="@color/on_surface_variant" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Goal of gratitude"
+                    android:textColor="@color/on_surface"
+                    android:textStyle="italic" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/on_surface_variant"
+            android:text="Stay consistent. Small steps add up." />
+
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="10dp"
+            app:strokeWidth="0dp"
+            app:cardBackgroundColor="@android:color/transparent"
+            app:rippleColor="@color/ripple_soft">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_glass"
+                android:orientation="vertical"
+                android:padding="18dp"
+                android:animateLayoutChanges="true">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✨"
+                        android:textSize="22sp"
+                        android:contentDescription="@null"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="28dp"
+                        android:layout_marginStart="8dp"
+                        android:paddingHorizontal="12dp"
+                        android:gravity="center_vertical"
+                        android:text="Daily Spark"
+                        android:textSize="12sp"
+                        android:textColor="@color/btn_tonal_fg"
+                        android:background="@drawable/bg_chip_soft"/>
+
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"/>
+
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnNewQuote"
+                            style="@style/Icon.Tonal.Pill"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            app:icon="@drawable/ic_refresh_24"
+                            app:iconTint="@color/btn_tonal_fg"/>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnCopyQuote"
+                            style="@style/Icon.Tonal.Pill"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="6dp"
+                            app:icon="@drawable/ic_copy_24"
+                            app:iconTint="@color/btn_tonal_fg"/>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnShareQuote"
+                            style="@style/Icon.Outlined.Pill"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="6dp"
+                            app:icon="@drawable/ic_share_24"
+                            app:iconTint="@color/btn_tonal_fg"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="❝"
+                    android:textSize="28sp"
+                    android:alpha="0.6"
+                    android:textColor="@color/on_surface"/>
+
+
+                <TextView
+                    android:id="@+id/tvQuote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Small daily improvements are the key to long-term results."
+                    android:textColor="@color/on_surface"
+                    android:textSize="22sp"
+                    android:fontFamily="@font/playfair_display_semibold"
+                    android:lineSpacingExtra="2dp"/>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_feather_24"
+                        android:tint="@color/on_surface_variant"
+                        android:contentDescription="@null"/>
+
+                    <TextView
+                        android:id="@+id/tvAuthor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="Unknown"
+                        android:textColor="@color/on_surface_variant"
+                        android:fontFamily="@font/manrope_medium"/>
+                </LinearLayout>
+
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@color/glass_stroke"/>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="12dp"
+                        android:text="Progress"
+                        android:textSize="12sp"
+                        android:textColor="@color/on_surface"
+                        android:background="@drawable/pill_tag_sage"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:layout_marginStart="8dp"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="12dp"
+                        android:text="Consistency"
+                        android:textSize="12sp"
+                        android:textColor="@color/on_surface"
+                        android:background="@drawable/pill_tag_sky"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:layout_marginStart="8dp"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="12dp"
+                        android:text="Mindset"
+                        android:textSize="12sp"
+                        android:textColor="@color/on_surface"
+                        android:background="@drawable/pill_tag_sand"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+        <include
+            android:id="@+id/sectionHabits"
+            layout="@layout/home_card_habits"/>
+
+        <include
+            android:id="@+id/sectionWater"
+            layout="@layout/home_card_water"/>
+
+        <include
+            android:id="@+id/sectionMood"
+            layout="@layout/home_card_mood"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="14dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/quickAddHabit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add Habit"
+                app:icon="@drawable/ic_check_circlee"
+                app:iconPadding="6dp"
+                app:iconGravity="textStart"
+                app:backgroundTint="@color/btn_tonal_bg"
+                app:iconTint="@color/btn_tonal_fg"
+                android:textColor="@color/btn_tonal_fg"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/quickAddMood"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Add Mood"
+                app:icon="@drawable/ic_smile"
+                app:iconPadding="6dp"
+                app:iconGravity="textStart"
+                app:backgroundTint="@color/btn_tonal_bg"
+                app:iconTint="@color/btn_tonal_fg"
+                android:textColor="@color/btn_tonal_fg"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/quickLogCup"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Log cup"
+                app:icon="@drawable/ic_water_24"
+                app:iconPadding="6dp"
+                app:iconGravity="textStart"
+                app:backgroundTint="@color/btn_tonal_bg"
+                app:iconTint="@color/btn_tonal_fg"
+                android:textColor="@color/btn_tonal_fg"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share today’s wellness summary"
+            android:layout_marginTop="12dp"
+            app:icon="@drawable/ic_share"
+            app:iconPadding="6dp"
+            app:iconGravity="textStart"
+            app:backgroundTint="@color/btn_primary"
+            android:textColor="@color/on_primary"/>
+    </LinearLayout>
+</ScrollView>

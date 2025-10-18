@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_habits_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/habitsFragment"
+        android:icon="@drawable/ic_habits"
+        android:title="Habits" />
+    <item
+        android:id="@+id/moodFragment"
+        android:icon="@drawable/ic_mood_24"
+        android:title="Mood" />
+    <item
+        android:id="@+id/hydrationFragment"
+        android:icon="@drawable/ic_water_24"
+        android:title="Hydration" />
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/ic_settings_24"
+        android:title="Settings" />
+</menu>
+

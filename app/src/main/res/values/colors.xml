@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_purple">#6C4ACF</color>
+    <color name="brand_purple_dark">#4B2DBA</color>
+    <color name="brand_purple_light">#8F74F0</color>
+    <color name="brand_black">#000000</color>
+    <color name="brand_white">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F3F3F6</color>
+    <color name="on_surface">#1A1A1A</color>
+    <color name="on_surface_variant">#5C5C5C</color>
+    <color name="error">#B00020</color>
+    <color name="card_tint_soft">#FFF6FA</color>
+    <color name="lavender">#E9E2FF</color>
+    <color name="peach">#FFE2E0</color>
+    <color name="mint">#CFEFE5</color>
+    <color name="tonal_button_bg">#ECE6F6</color>
+    <color name="sage_50">#F4F8F6</color>
+    <color name="sage_100">#E7F1ED</color>
+    <color name="sage_300">#B7D7CC</color>
+    <color name="teal_600">#2E7D6B</color>
+    <color name="sky_50">#F3F8FC</color>
+    <color name="sky_200">#CFE6F7</color>
+    <color name="sky_700">#2C6E94</color>
+    <color name="sand_100">#FAF2E8</color>
+    <color name="btn_primary">#2E7D6B</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="btn_tonal_bg">#DDECE7</color>
+    <color name="btn_tonal_fg">#1F5C4F</color>
+    <color name="tag_sage">#EAF4F0</color>
+    <color name="tag_sky">#E7F2FA</color>
+    <color name="tag_sand">#FBF3E8</color>
+    <color name="glass_80">#CCFFFFFF</color>   <!-- 80% white -->
+    <color name="glass_stroke">#66FFFFFF</color>
+    <color name="ripple_soft">#1A000000</color>
+</resources>
